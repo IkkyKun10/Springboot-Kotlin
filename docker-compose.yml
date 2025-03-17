@@ -1,0 +1,12 @@
+version: '2.32.4'
+
+services:
+  kotlin-restful-api-postgres:
+    container_name: "kotlin-restful-api-postgres"
+    image: postgres:17.4-alpine3.21
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_PASSWORD: kotlin
+      POSTGRES_USER: user
+      POSTGRES_DB: restful-api
