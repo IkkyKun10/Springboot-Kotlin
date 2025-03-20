@@ -1,0 +1,100 @@
+### Create Product
+POST http://localhost:8080/api/v1/product
+Content-Type: application/json
+Accept: application/json
+X-Api-Key: SECRET
+
+{
+  "id": "A0022",
+  "name": "Android TV",
+  "price": 4000000,
+  "quantity": 100
+}
+
+### Create Invalid Body Product
+
+POST http://localhost:8080/api/v1/product
+Content-Type: application/json
+Accept: application/json
+X-Api-Key: SECRET
+
+{
+  "id": "A0012",
+  "name": "Android TV",
+  "price": 4000000,
+  "quantity": -100
+}
+
+### Get product
+
+GET http://localhost:8080/api/v1/products/A0011
+Accept: application/json
+X-Api-Key: SECRET
+
+### Get product invalid
+
+GET http://localhost:8080/api/v1/products/988827
+Accept: application/json
+X-Api-Key: SECRET
+
+
+### Update product
+
+PUT http://localhost:8080/api/v1/products/A0011
+Content-Type: application/json
+Accept: application/json
+X-Api-Key: SECRET
+
+{
+  "name": "Android SmartTv",
+  "price": 3747759599,
+  "quantity": 100
+}
+
+### Update product not found
+
+PUT http://localhost:8080/api/v1/products/ASAL
+Content-Type: application/json
+Accept: application/json
+X-Api-Key: SECRET
+
+{
+  "name": "Android TV",
+  "price": 4000000,
+  "quantity": -100
+}
+
+### Update product invalid body
+
+PUT http://localhost:8080/api/v1/products/A0011
+Content-Type: application/json
+Accept: application/json
+X-Api-Key: SECRET
+
+{
+  "name": "Android TV",
+  "price": 4000000,
+  "quantity": -100
+}
+
+### Delete Product
+
+DELETE http://localhost:8080/api/v1/products/A0011
+Accept: application/json
+X-Api-Key: SECRET
+
+### Get list product
+GET http://localhost:8080/api/v1/products
+Accept: application/json
+X-Api-Key: SECRET
+
+
+### Get list product with size
+GET http://localhost:8080/api/v1/products?size=5
+Accept: application/json
+X-Api-Key: SECRET
+
+### Get list product with page and size
+GET http://localhost:8080/api/v1/products?size=5&page=1
+X-Api-Key: SECRET
+Accept: application/json
