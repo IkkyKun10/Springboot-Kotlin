@@ -3,7 +3,7 @@ version: '2.32.4'
 services:
   kotlin-restful-api:
     container_name: kotlin-restful-api
-    image: kotlin-resful-api:0.0.1
+    image: kotlin-resful-api:0.0.2
     ports:
       - 8080:8080
     environment:
